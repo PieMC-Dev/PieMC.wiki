@@ -1,4 +1,4 @@
-# PieMC Docs: (also seen here: https://PieMC-Dev.github.io/Docs)
+# PieMC Docs: (also seen here: https://PieMC-Dev.github.io/docs)
 ## Latest Version: **V0.1.0.1_DEV**
 ### Features and Planned Features:
 
